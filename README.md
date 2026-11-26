@@ -22,3 +22,4 @@ npm run build
 
 Set `NEXT_PUBLIC_SITE_URL` and (once approved) `NEXT_PUBLIC_ADSENSE_CLIENT_ID` via `.env.local` or your hosting dashboard.
 # typepace
+# typepace
